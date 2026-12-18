@@ -8,3 +8,4 @@ qubix.config.json
 key.json
 binding.json
 .env
+site/tools/qr-matrices.json

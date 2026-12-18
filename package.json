@@ -1,0 +1,20 @@
+{
+  "name": "qubix-ledger",
+  "version": "0.2.0",
+  "description": "Qubix Ledger: multi-chain post-quantum key registry, exposure scanner and Security API for EVM networks",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.18" },
+  "bin": { "qubix": "src/cli.ts" },
+  "scripts": {
+    "test": "node --test tests/*.test.ts",
+    "typecheck": "tsc -p tsconfig.json",
+    "demo": "node src/cli.ts devnet",
+    "serve": "node src/cli.ts serve",
+    "scan": "node src/cli.ts scan",
+    "qubix": "node src/cli.ts",
+    "contracts:test": "cd contracts && forge test -vv"
+  },
+  "devDependencies": {}
+}

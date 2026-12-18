@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qubix Ledger</title>
+<meta name="claude:search" content="Brand site for Qubix Ledger, a multi-chain post-quantum security project for EVM networks. Visitors explore an animated pixel-voxel logo, a quantum threat chart, demo readiness grades, developer quickstarts, a proposed token plan, a brand kit and a Bitcoin donation card with QR code. Styled in bronze, orange and blue with pixel-art accents, like a crypto project landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--blue:#1d4fe6;--blue2:#0d1f66;--bronze:#b8763a;--bronze2:#7a4a1f;--orange:#ff6a13;--bg:light-dark(#ffffff,#070d26);--ink:light-dark(#0b1433,#e8eeff);--soft:light-dark(#4a5677,#a9b6dc);--panel:light-dark(#f2f5fd,#0e1838);--line:light-dark(#dbe2f3,#1f2c57)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,44px)}h3{font-size:20px;line-height:1.2}
+a{color:inherit}p{margin:0 0 1em;max-width:68ch}
+.band{padding-block:clamp(44px,6vw,96px);padding-inline:max(5vw,16px)}.in{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:10px;border:0;font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.pri{background:var(--orange);color:#1a0a00}.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+code,pre,.mono{font-family:"JetBrains Mono",ui-monospace,monospace}pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
+.px{font-family:Silkscreen,"JetBrains Mono",monospace}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--blue2) 92%,transparent);backdrop-filter:blur(8px);color:#fff}
+nav .in{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:none}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:17px;font-weight:700}
+.brand svg{width:30px;height:30px}
+.links{display:flex;gap:18px;margin-left:auto;overflow-x:auto}.links a{text-decoration:none;opacity:.85;font-size:15px;white-space:nowrap;padding:10px 0}.links a:hover{opacity:1}
+@media(max-width:760px){.links{display:none}nav .btn{margin-left:auto}}
+</style>
+<nav><div class="in">
+  <a class="brand px" href="#top"><svg id="navmark" viewBox="0 0 7 8" aria-hidden="true"></svg>Qubix Ledger</a>
+  <div class="links"><a href="#threat">Threat</a><a href="#product">Product</a><a href="#developers">Developers</a><a href="#backers">Backers</a><a href="#brand">Brand</a></div>
+  <a class="btn pri" href="#support">Support</a>
+</div></nav>
+
+<style>
+#top{background:radial-gradient(120% 90% at 80% 30%,#2a66ff 0%,var(--blue) 40%,var(--blue2) 100%);color:#fff;position:relative;overflow:hidden}
+#top .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:32px;align-items:center}
+#top h1{font-size:clamp(36px,5.4vw,64px);margin-bottom:18px}
+#top p{font-size:18px;color:#dbe5ff}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 32px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;border-top:1px solid #ffffff33;padding-top:20px}
+.kpis b{display:block;font:700 30px "Space Grotesk",sans-serif;color:#fff}.kpis span{font-size:13px;color:#c9d6ff}
+.stage{position:relative;aspect-ratio:1/0.92}
+#vox{width:100%;height:100%;display:block;cursor:crosshair;touch-action:none}
+.tag{position:absolute;left:0;bottom:4px;font-size:13px;color:#c9d6ff}
+.chips{display:flex;gap:8px;position:absolute;right:0;bottom:0}
+.chips button{width:44px;height:44px;border-radius:10px;border:2px solid #ffffff55;cursor:pointer}
+.chips button[aria-pressed=true]{border-color:#fff}
+@media(max-width:860px){#top .in{grid-template-columns:1fr}.stage{order:-1;max-width:520px;width:100%;margin:0 auto}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header id="top" class="band"><div class="in">
+  <div>
+    <h1>Post-quantum security for EVM accounts, before Q-day</h1>
+    <p>Qubix Ledger finds which accounts a quantum computer could drain, binds them to NIST post-quantum keys, and grades their readiness across 8 EVM networks. Open source, zero dependencies, runs today.</p>
+    <div class="cta"><a class="btn pri" href="#developers">Run the MVP</a><a class="btn ghost" href="#product">See how it works</a></div>
+    <div class="kpis"><div><b>8</b><span>EVM networks</span></div><div><b>32</b><span>automated tests passing</span></div><div><b>0</b><span>npm dependencies</span></div><div><b>FIPS 204</b><span>ML-DSA, checked against OpenSSL</span></div></div>
+  </div>
+  <div class="stage">
+    <canvas id="vox" aria-label="Animated pixel-voxel Q logo in bronze, orange and blue. Move the pointer over it to lift the cubes."></canvas>
+    <span class="tag">Move over the cube to lift it</span>
+    <div class="chips" role="group" aria-label="Logo light"><button id="c0" aria-pressed="true" aria-label="Bronze to blue" style="background:linear-gradient(135deg,#b8763a,#ff6a13,#1d4fe6)"></button><button id="c1" aria-pressed="false" aria-label="Bronze" style="background:linear-gradient(135deg,#7a4a1f,#e0a060)"></button><button id="c2" aria-pressed="false" aria-label="Blue" style="background:linear-gradient(135deg,#0d1f66,#5f8cff)"></button></div>
+  </div>
+</div></header>
+
+<style>
+#threat .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:start}
+.bars{display:grid;gap:14px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr);gap:4px}
+.bar .t{display:flex;justify-content:space-between;gap:12px;font-size:15px}.bar .t b{font-family:"Space Grotesk";white-space:nowrap}
+.bar .tr{height:22px;background:var(--panel);border-radius:6px;overflow:hidden}
+.bar .f{height:100%;background:repeating-linear-gradient(90deg,var(--c) 0 10px,color-mix(in srgb,var(--c) 80%,#fff) 10px 12px);width:0;transition:width 1.2s ease}
+@media(max-width:860px){#threat .in{grid-template-columns:1fr;gap:24px}}
+</style>
+<section id="threat" class="band"><div class="in">
+  <div>
+    <h2>The qubits needed to break an Ethereum key fell 16,000-fold in four years</h2>
+    <p>Every standard EVM account signs with ECDSA on secp256k1. Once an account sends a transaction its public key is on-chain, and a large enough quantum computer could derive the private key from it. The same key controls the account on every EVM chain.</p>
+    <p>No such machine exists yet: 2026 hardware has about 1,000–1,200 physical qubits. But estimates keep falling, and the Ethereum Foundation targets about 2029 for post-quantum security at L1. Migrating millions of accounts takes years, so the work starts now.</p>
+  </div>
+  <div>
+    <div class="bars" id="bars"></div>
+    <p class="note" style="margin-top:14px">Physical qubits, log scale. Estimates use different hardware and run times, so they are not like-for-like. Sources: <a href="https://arxiv.org/abs/2606.14484">Quantum Horizon (arXiv 2606.14484)</a>, <a href="https://www.ionq.com/blog/the-first-full-stack-blueprint-for-breaking-256-bit-elliptic-curve-signatures">IonQ, Sept 2026</a>.</p>
+  </div>
+</div></section>
+
+<style>
+#product{background:var(--panel)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:28px 0 16px}
+.steps button{min-height:64px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Inter;cursor:pointer;text-align:left;padding:12px 14px}
+.steps button[aria-selected=true]{border-color:var(--orange);box-shadow:0 0 0 3px color-mix(in srgb,var(--orange) 25%,transparent)}
+.steps small{display:block;color:var(--soft);font-weight:500}
+.stepview{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px}
+.term{background:#0a1236;color:#d6e2ff;border-radius:10px;padding:16px;font-size:13.5px;line-height:1.6;margin:0;white-space:pre}
+.term .k{color:#ff9a52}.term .c{color:#7f93c7}
+.grades{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px;margin-top:40px;align-items:start}
+.accts{display:flex;flex-wrap:wrap;gap:8px}
+.accts button{min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px Inter;cursor:pointer}
+.accts button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.gcard{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px}
+.gl{width:88px;height:88px;border-radius:16px;display:grid;place-items:center;font:700 48px Silkscreen,monospace;color:#fff}
+.gcard ul{margin:8px 0 0;padding-left:18px}.gcard li{margin:4px 0}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.stepview,.grades{grid-template-columns:1fr}}
+</style>
+<section id="product" class="band"><div class="in">
+  <h2>Four steps take an account from exposed to provably prepared</h2>
+  <p>Keys stay on your machine. Your wallet sends the transaction. Anyone can re-check the proof from public chain data.</p>
+  <div class="steps" role="tablist" id="steps"></div>
+  <div class="stepview"><div id="stxt"></div><pre class="term" id="scode"></pre></div>
+
+  <div class="grades">
+    <div>
+      <h3>Readiness grades for seven typical accounts</h3>
+      <p>Pick an account to see the grade, findings and next step the scanner gives it.</p>
+      <div class="accts" id="accts"></div>
+      <p class="note" style="margin-top:12px">Sample results from the bundled local devnet (simulated chains), not live accounts.</p>
+    </div>
+    <div class="gcard" aria-live="polite"><div class="gl" id="gl">F</div><div><h3 id="gt" style="margin:0"></h3><div id="gs" class="note"></div><ul id="gf"></ul></div></div>
+  </div>
+</div></section>
+
+<style>
+#developers .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:-1px}
+.tabs button{min-height:44px;padding:8px 14px;border:1px solid var(--line);border-bottom:0;border-radius:10px 10px 0 0;background:var(--panel);color:var(--soft);font:600 14px Inter;cursor:pointer}
+.tabs button[aria-selected=true]{background:#0a1236;color:#fff;border-color:#0a1236}
+.code{position:relative}.code .term{border-top-left-radius:0}
+.copy{position:absolute;top:10px;right:10px;min-height:36px;padding:6px 12px;border-radius:8px;border:1px solid #ffffff33;background:#16205a;color:#fff;font:600 13px Inter;cursor:pointer}
+.layers{display:grid;gap:8px}
+.layer{border-radius:12px;padding:14px 16px;color:#fff}
+.layer b{display:block;font-family:"Space Grotesk";font-size:17px}.layer span{font-size:14px;opacity:.9}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.facts div{border-top:3px solid var(--bronze);padding-top:8px}.facts b{font:700 26px "Space Grotesk"}.facts span{display:block;font-size:13.5px;color:var(--soft)}
+@media(max-width:860px){#developers .in{grid-template-columns:1fr}}
+</style>
+<section id="developers" class="band"><div class="in">
+  <div>
+    <h2>Runs on Node 22 with nothing to install</h2>
+    <p>Keccak, ML-DSA-44/65/87, EIP-712 binding, an 8-chain scanner, a Security API and a dashboard, written in plain TypeScript that Node runs directly. The local devnet simulates all 8 chains, so the whole flow works offline.</p>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="code"><button class="copy" id="copy">Copy</button><pre class="term" id="tcode"></pre></div>
+    <div class="facts">
+      <div><b>19</b><span>issues found by audits and fixed, each with a regression test</span></div>
+      <div><b>2 ways</b><span>ML-DSA interop with OpenSSL: our signatures verify there, theirs here</span></div>
+      <div><b>1 address</b><span>CREATE2 registry, same on every chain</span></div>
+    </div>
+  </div>
+  <div>
+    <h3>Solidity holds value; Rust does the heavy maths</h3>
+    <div class="layers" id="layers"></div>
+    <p class="note" style="margin-top:12px">Arbitrum paused new Stylus (Rust) activations on 2 Oct 2026; the Solidity verifier settles challenges until they reopen.</p>
+  </div>
+</div></section>
+
+<style>
+#backers{background:var(--blue2);color:#fff}
+#backers .note{color:#b9c6ef}
+#backers .in>.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end}
+.mkt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.mkt div{border-left:3px solid var(--orange);padding-left:12px}.mkt b{display:block;font:700 28px "Space Grotesk"}.mkt span{font-size:14px;color:#c9d6ff}
+.alloc{display:flex;height:44px;border-radius:10px;overflow:hidden;margin:28px 0 14px}
+.alloc button{border:0;cursor:pointer;height:100%;padding:0;transition:filter .2s}
+.alloc button:hover,.alloc button[aria-pressed=true]{filter:brightness(1.25)}
+.legend{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 16px;font-size:14px}
+.legend div{display:flex;gap:8px;align-items:baseline}.legend i{width:12px;height:12px;border-radius:3px;flex:none;transform:translateY(1px)}
+#ainfo{min-height:52px;margin-top:14px;font-size:15px;color:#dbe5ff}
+.road{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:36px}
+.road div{background:#ffffff10;border-radius:12px;padding:14px;border-top:4px solid var(--c)}
+.road b{font-family:"Space Grotesk";font-size:17px}.road small{display:block;color:#c9d6ff;margin-bottom:6px}
+.road p{font-size:14px;margin:0;color:#dbe5ff}
+@media(max-width:860px){#backers .in>.top{grid-template-columns:1fr}.mkt,.road{grid-template-columns:repeat(2,minmax(0,1fr))}.legend{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="backers" class="band"><div class="in">
+  <div class="top">
+    <div>
+      <h2>A years-long migration with no EVM-wide tool yet</h2>
+      <p>Post-quantum projects so far ask users to move to a new chain. Qubix protects assets where they already are, on the 8 EVM networks most value sits on, while Ethereum's own upgrade lands around 2029.</p>
+    </div>
+    <div class="mkt">
+      <div><b>$7–20B</b><span>quantum-resistant token sector, Dec 2026, by tracker</span></div>
+      <div><b>~2029</b><span>Ethereum Foundation L1 post-quantum target</span></div>
+      <div><b>0</b><span>tokens issued so far: QUBIX is a proposal</span></div>
+    </div>
+  </div>
+  <h3 style="margin-top:44px">Proposed QUBIX allocation: 587,000,000 fixed supply</h3>
+  <div class="alloc" id="alloc" role="group" aria-label="Proposed allocation"></div>
+  <div class="legend" id="legend"></div>
+  <div id="ainfo">Select a segment to see its release terms.</div>
+  <p class="note">Proposed design under legal review. Not an offer to sell or a solicitation to buy any token, and nothing here is investment advice. Crypto-assets may lose all their value.</p>
+  <div class="road" id="road"></div>
+</div></section>
+
+<style>
+#brand .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:24px}
+.logo{border-radius:16px;display:grid;place-items:center;gap:14px;padding:36px 20px;text-align:center}
+.logo svg{width:96px;height:110px;image-rendering:pixelated}
+.logo .wm{font:700 28px Silkscreen,monospace}
+.sw{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:20px}
+.sw button{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg);color:var(--ink);text-align:left;cursor:pointer;padding:0;font:500 14px Inter}
+.sw i{display:block;height:84px}.sw span{display:block;padding:10px 12px}.sw small{display:block;color:var(--soft);font-family:"JetBrains Mono"}
+.type{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.type div{background:var(--panel);border-radius:12px;padding:16px}
+@media(max-width:860px){#brand .grid,.type{grid-template-columns:1fr}.sw{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="brand" class="band"><div class="in">
+  <h2>Brand kit: a cube of pixels in bronze, orange and blue</h2>
+  <p>The mark is a Q built from 7 × 8 pixels, lit from bronze through orange to blue: established value carried into a post-quantum future. Use it on white or deep blue, with clear space of two pixels around it.</p>
+  <div class="grid">
+    <div class="logo" style="background:#fff;color:#0b1433"><svg class="mk" viewBox="0 0 7 8" role="img" aria-label="Qubix Ledger mark"></svg><div class="wm">Qubix Ledger</div><button class="btn ghost" id="svgcopy" style="color:#0b1433">Copy SVG mark</button></div>
+    <div class="logo" style="background:#0d1f66;color:#fff"><svg class="mk" viewBox="0 0 7 8" role="img" aria-label="Qubix Ledger mark on blue"></svg><div class="wm">Qubix Ledger</div><span style="color:#c9d6ff">Quantum-aware. Multi-chain. Secure.</span></div>
+  </div>
+  <div class="sw" id="sw"></div>
+  <div class="type">
+    <div><div style="font:700 26px 'Space Grotesk'">Space Grotesk</div><span class="note">Headlines, 700</span></div>
+    <div><div style="font:500 22px Inter">Inter</div><span class="note">Body and interface, 400–600</span></div>
+    <div><div class="px" style="font-size:22px">Silkscreen</div><span class="note">Wordmark and pixel accents only</span></div>
+  </div>
+</div></section>
+
+<style>
+#support{background:linear-gradient(135deg,var(--bronze2),var(--bronze) 55%,#d98a3f);color:#fff}
+#support .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center}
+#support p{color:#fff3e6}
+.addr{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:#00000033;border-radius:12px;padding:12px 14px;margin:18px 0}
+.addr code{font-size:15px;flex:1 1 260px}
+.addr button{min-height:44px}
+.qr{background:#fff;border-radius:18px;padding:18px;display:grid;justify-items:center;gap:10px;color:#0b1433;box-shadow:0 20px 50px #0004}
+.qr svg{width:min(260px,70vw);height:auto;image-rendering:pixelated}
+.ok{display:inline-flex;gap:6px;align-items:center;font-size:13px;font-weight:600;background:#ffffff22;border-radius:999px;padding:4px 10px}
+@media(max-width:860px){#support .in{grid-template-columns:1fr}.qr{justify-self:center}}
+</style>
+<section id="support" class="band"><div class="in">
+  <div>
+    <h2>Support the build in Bitcoin</h2>
+    <p>Qubix Ledger is built in the open and is not funded by a token sale. Donations pay for audits, testnet gas on 8 chains and the bug bounty, the three things standing between the MVP and a public launch.</p>
+    <div class="addr"><code id="btc">bc1q9tvrxadr2h5vpjxkp7565smnaj9dpcxcaz0u9z</code><button class="btn pri" id="btccopy">Copy address</button><a class="btn ghost" id="btclink" href="bitcoin:bc1q9tvrxadr2h5vpjxkp7565smnaj9dpcxcaz0u9z">Open in wallet</a></div>
+    <span class="ok" id="chk">Checking address…</span>
+    <p style="margin-top:18px"><strong>Hash-shielded, not private.</strong> This native SegWit (bc1q) address only publishes a hash of its public key, so its key stays hidden from a future quantum attacker until the address first spends. Bitcoin has no private addresses: every donation and amount is publicly visible on-chain.</p>
+    <p class="note" style="color:#ffe7d1">Donations are gifts. They do not buy QUBIX tokens, equity, or any right or return. Always check the address in your wallet matches the one shown here.</p>
+  </div>
+  <div class="qr"><svg id="qrsvg" role="img" aria-label="QR code for the Bitcoin donation address"></svg><span class="mono" style="font-size:13px">Scan with any Bitcoin wallet</span></div>
+</div></section>
+
+<style>
+footer{background:#050a1d;color:#a9b6dc;font-size:14px}
+footer .in{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+</style>
+<footer class="band" style="padding-block:28px"><div class="in">
+  <a class="brand px" href="#top" style="color:#fff"><svg class="mk" viewBox="0 0 7 8" style="width:26px;height:30px" aria-hidden="true"></svg>Qubix Ledger</a>
+  <span>Testnet MVP, not audited by a third party. Readiness grades describe on-chain exposure only. MIT licence.</span>
+</div></footer>
+
+<script>
+{
+// ---------- QR encoder (byte mode, ECC M, versions 1-10; tested by decoding with OpenCV) ----------
+function qrEncode(text){const bytes=Array.from(new TextEncoder().encode(text));const BLOCKS=[0,1,1,1,2,2,4,4,4,5,5],ECC=[0,10,16,26,18,24,16,18,22,22,26];const rawCw=v=>{let r=(16*v+128)*v+64;if(v>=2){const n=Math.floor(v/7)+2;r-=(25*n-10)*n-55;if(v>=7)r-=36}return Math.floor(r/8)};let ver=1;for(;ver<=10;ver++){const cap=rawCw(ver)-ECC[ver]*BLOCKS[ver];if(4+(ver<10?8:16)+8*bytes.length<=cap*8)break}if(ver>10)throw new Error('QR: data too long');const size=ver*4+17,cap=rawCw(ver)-ECC[ver]*BLOCKS[ver];const bits=[];const put=(v,n)=>{for(let i=n-1;i>=0;i--)bits.push((v>>>i)&1)};put(4,4);put(bytes.length,ver<10?8:16);bytes.forEach(b=>put(b,8));put(0,Math.min(4,cap*8-bits.length));while(bits.length%8)bits.push(0);const data=[];for(let i=0;i<bits.length;i+=8)data.push(parseInt(bits.slice(i,i+8).join(''),2));for(let p=0xEC;data.length<cap;p^=0xEC^0x11)data.push(p);const mul=(x,y)=>{let z=0;for(let i=7;i>=0;i--){z=(z<<1)^((z>>>7)*0x11D);z^=((y>>>i)&1)*x}return z&0xFF};const ecLen=ECC[ver],div=new Array(ecLen).fill(0);div[ecLen-1]=1;for(let i=0,root=1;i<ecLen;i++){for(let j=0;j<ecLen;j++){div[j]=mul(div[j],root);if(j+1<ecLen)div[j]^=div[j+1]}root=mul(root,2)}const rem=d=>{const r=new Array(ecLen).fill(0);for(const b of d){const f=b^r.shift();r.push(0);for(let i=0;i<ecLen;i++)r[i]^=mul(div[i],f)}return r};const nb=BLOCKS[ver],raw=rawCw(ver),nShort=nb-raw%nb,shortLen=Math.floor(raw/nb);const blocks=[];for(let i=0,k=0;i<nb;i++){const dat=data.slice(k,k+shortLen-ecLen+(i<nShort?0:1));k+=dat.length;const e=rem(dat);if(i<nShort)dat.push(0);blocks.push(dat.concat(e))}const cw=[];for(let i=0;i<blocks[0].length;i++)for(let j=0;j<nb;j++)if(i!==shortLen-ecLen||j>=nShort)cw.push(blocks[j][i]);const M=Array.from({length:size},()=>new Array(size).fill(false));const F=Array.from({length:size},()=>new Array(size).fill(false));const set=(x,y,d)=>{M[y][x]=d;F[y][x]=true};for(let i=0;i<size;i++){set(6,i,i%2===0);set(i,6,i%2===0)}for(const[cx,cy]of[[3,3],[size-4,3],[3,size-4]])for(let dy=-4;dy<=4;dy++)for(let dx=-4;dx<=4;dx++){const x=cx+dx,y=cy+dy,d=Math.max(Math.abs(dx),Math.abs(dy));if(x>=0&&x<size&&y>=0&&y<size)set(x,y,d!==2&&d!==4)}if(ver>=2){const n=Math.floor(ver/7)+2,step=Math.ceil((ver*4+4)/(n*2-2))*2;const pos=[6];for(let p=size-7;pos.length<n;p-=step)pos.splice(1,0,p);for(let i=0;i<n;i++)for(let j=0;j<n;j++){if((i===0&&j===0)||(i===0&&j===n-1)||(i===n-1&&j===0))continue;for(let dy=-2;dy<=2;dy++)for(let dx=-2;dx<=2;dx++)set(pos[i]+dx,pos[j]+dy,Math.max(Math.abs(dx),Math.abs(dy))!==1)}}const drawFormat=mask=>{const d=(0<<3)|mask;let r=d;for(let i=0;i<10;i++)r=(r<<1)^((r>>>9)*0x537);const b=((d<<10)|r)^0x5412,g=i=>((b>>>i)&1)!==0;for(let i=0;i<=5;i++)set(8,i,g(i));set(8,7,g(6));set(8,8,g(7));set(7,8,g(8));for(let i=9;i<15;i++)set(14-i,8,g(i));for(let i=0;i<8;i++)set(size-1-i,8,g(i));for(let i=8;i<15;i++)set(8,size-15+i,g(i));set(8,size-8,true)};drawFormat(0);if(ver>=7){let r=ver;for(let i=0;i<12;i++)r=(r<<1)^((r>>>11)*0x1F25);const b=(ver<<12)|r;for(let i=0;i<18;i++){const bit=((b>>>i)&1)!==0,a=size-11+i%3,c=Math.floor(i/3);set(a,c,bit);set(c,a,bit)}}let k=0;for(let right=size-1;right>=1;right-=2){if(right===6)right=5;for(let v=0;v<size;v++)for(let j=0;j<2;j++){const x=right-j,up=((right+1)&2)===0,y=up?size-1-v:v;if(!F[y][x]&&k<cw.length*8){M[y][x]=((cw[k>>>3]>>>(7-(k&7)))&1)!==0;k++}}}const cond=[(x,y)=>(x+y)%2===0,(x,y)=>y%2===0,x=>x%3===0,(x,y)=>(x+y)%3===0,(x,y)=>(Math.floor(x/3)+Math.floor(y/2))%2===0,(x,y)=>x*y%2+x*y%3===0,(x,y)=>(x*y%2+x*y%3)%2===0,(x,y)=>((x+y)%2+x*y%3)%2===0];const apply=m=>{for(let y=0;y<size;y++)for(let x=0;x<size;x++)if(!F[y][x]&&cond[m](x,y))M[y][x]=!M[y][x]};const penalty=()=>{let p=0,dark=0;for(let y=0;y<size;y++)for(const horiz of[true,false]){let run=1;for(let x=1;x<size;x++){const a=horiz?M[y][x]:M[x][y],b=horiz?M[y][x-1]:M[x-1][y];if(a===b)run++;else{if(run>=5)p+=run-2;run=1}}if(run>=5)p+=run-2}for(let y=0;y<size-1;y++)for(let x=0;x<size-1;x++){const c=M[y][x];if(c===M[y][x+1]&&c===M[y+1][x]&&c===M[y+1][x+1])p+=3}for(const row of M)for(const c of row)if(c)dark++;return p+Math.floor(Math.abs(dark*20-size*size*10)/(size*size))*10};let best=0,bestP=Infinity;for(let m=0;m<8;m++){apply(m);drawFormat(m);const p=penalty();if(p<bestP){bestP=p;best=m}apply(m)}apply(best);drawFormat(best);return M}
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+// ---------- pixel mark ----------
+const Q=['.XXXXX.','XX...XX','XX...XX','XX...XX','XX.X.XX','XX..XX.','.XXXX.X','.....XX'];
+const mix=(a,b,t)=>{const p=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));const A=p(a),B=p(b);return'#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('')};
+const ramp=(t,stops)=>{const n=stops.length-1,i=Math.min(n-1,Math.floor(t*n));return mix(stops[i],stops[i+1],t*n-i)};
+const BRAND=['#b8763a','#ff6a13','#1d4fe6'];
+const markSVG=()=>{let s='';Q.forEach((r,y)=>[...r].forEach((c,x)=>{if(c==='X')s+=`<rect x="${x}" y="${y}" width="1.02" height="1.02" fill="${ramp((x+y)/13,BRAND)}"/>`}));return s};
+document.querySelectorAll('svg.mk,#navmark').forEach(e=>e.innerHTML=markSVG());
+$('svgcopy').addEventListener('click',async e=>{const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 7 8" shape-rendering="crispEdges">${markSVG()}</svg>`;try{await navigator.clipboard.writeText(svg);e.target.textContent='Copied'}catch{e.target.textContent='Copy blocked'}setTimeout(()=>e.target.textContent='Copy SVG mark',1600)});
+
+// ---------- voxel hero ----------
+const cv=$('vox'),ctx=cv.getContext('2d');
+const PAL=[BRAND,['#5a3412','#b8763a','#f0b878'],['#0d1f66','#1d4fe6','#8fb0ff']];let pal=0;
+const vox=[];Q.forEach((r,row)=>[...r].forEach((c,x)=>{if(c==='X')for(let d=0;d<2;d++)vox.push({x,y:d,z:7-row,c:(x+row)/13,lift:0,drop:-10-(x+row)*0.9})}));
+vox.sort((a,b)=>(a.x+a.y+a.z)-(b.x+b.y+b.z)||a.z-b.z);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;if(reduce)vox.forEach(v=>v.drop=0);
+let W=0,H=0,s=0,ox=0,oy=0,mx=-1e9,my=-1e9,running=false,dpr=1;
+const shade=(h,f)=>{const p=[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));return`rgb(${p.map(v=>Math.max(0,Math.min(255,Math.round(f>1?v+(255-v)*(f-1):v*f)))).join(',')})`};
+const size=()=>{dpr=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);s=Math.min(W/11,H/14);ox=W/2-2.5*s;oy=H*0.08+7*s-s*0.2;kick()};
+const iso=(x,y,z)=>[ox+(x-y)*s,oy+(x+y)*s/2-z*s];
+function cube(v){const z=v.z+v.lift+v.drop;const[px,py]=iso(v.x,v.y,z);const c0=ramp(v.c,PAL[pal]);const c=v.lift>0.05?mix(c0,'#ffffff',Math.min(.35,v.lift*.7)):c0;const h=s;
+ ctx.fillStyle=shade(c,1.35);ctx.beginPath();ctx.moveTo(px,py);ctx.lineTo(px+s,py+s/2);ctx.lineTo(px,py+s);ctx.lineTo(px-s,py+s/2);ctx.fill();
+ ctx.fillStyle=shade(c,1);ctx.beginPath();ctx.moveTo(px-s,py+s/2);ctx.lineTo(px,py+s);ctx.lineTo(px,py+s+h);ctx.lineTo(px-s,py+s/2+h);ctx.fill();
+ ctx.fillStyle=shade(c,.62);ctx.beginPath();ctx.moveTo(px+s,py+s/2);ctx.lineTo(px,py+s);ctx.lineTo(px,py+s+h);ctx.lineTo(px+s,py+s/2+h);ctx.fill();
+ ctx.strokeStyle='rgba(255,255,255,.18)';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(px-s,py+s/2);ctx.lineTo(px,py);ctx.lineTo(px+s,py+s/2);ctx.stroke()}
+function frame(){let moving=false;ctx.clearRect(0,0,W,H);
+ // ground grid of pixels
+ ctx.fillStyle='rgba(255,255,255,.07)';for(let gx=-3;gx<11;gx++)for(let gy=-4;gy<7;gy++){const[px,py]=iso(gx,gy,-1);ctx.fillRect(px-1.5,py+s-1.5,3,3)}
+ // shadow
+ ctx.fillStyle='rgba(0,0,30,.28)';{const a=iso(-0.4,-0.2,-1),b=iso(7.6,-0.2,-1),c=iso(7.6,4.5,-1),d=iso(-0.4,4.5,-1);ctx.beginPath();ctx.moveTo(a[0],a[1]+s);ctx.lineTo(b[0],b[1]+s);ctx.lineTo(c[0],c[1]+s);ctx.lineTo(d[0],d[1]+s);ctx.fill()}
+ vox.forEach(v=>{if(v.drop<0){v.drop=Math.min(0,v.drop+0.45+(-v.drop)*0.08);moving=true}
+  const[px,py]=iso(v.x,v.y,v.z);const d=Math.hypot(px-mx,py+s/2-my);const t=d<s*2.2?(1-d/(s*2.2))*0.45:0;
+  const nl=v.lift+(t-v.lift)*0.18;if(Math.abs(nl-v.lift)>0.002)moving=true;v.lift=nl;cube(v)});
+ if(moving&&!reduce){requestAnimationFrame(frame)}else running=false}
+const kick=()=>{if(!running){running=true;requestAnimationFrame(frame)}};
+const vr=new ResizeObserver(size);vr.observe(cv);
+cv.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top;kick()});
+cv.addEventListener('pointerleave',()=>{mx=my=-1e9;kick()});
+[0,1,2].forEach(i=>$('c'+i).addEventListener('click',()=>{pal=i;[0,1,2].forEach(j=>$('c'+j).setAttribute('aria-pressed',j===i));document.fonts&&0;kick();running=false;frame()}));
+
+// ---------- threat bars (log scale) ----------
+const TH=[{n:'Webber et al., 2022 (break within 1 hour)',v:317e6,l:'~317M',c:'#7a4a1f'},{n:'Google Quantum AI, Mar 2026',v:5e5,l:'<500K',c:'#b8763a'},{n:'IonQ, Sept 2026 (trapped ion, 26 days/try)',v:19397,l:'~19.4K',c:'#ff6a13'},{n:'Largest 2026 machines (built today)',v:1200,l:'~1.2K',c:'#1d4fe6'}];
+const lg=v=>Math.log10(v),mn=2,mxv=lg(4e8);
+$('bars').innerHTML=TH.map(t=>`<div class="bar"><div class="t"><span>${esc(t.n)}</span><b>${t.l}</b></div><div class="tr"><div class="f" style="--c:${t.c}" data-w="${((lg(t.v)-mn)/(mxv-mn)*100).toFixed(1)}"></div></div></div>`).join('');
+requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('.f').forEach(f=>f.style.width=f.dataset.w+'%')));
+
+// ---------- steps ----------
+const ST=[
+ {t:'Scan',d:'Find exposure',x:'The scanner checks one address on 8 chains: account type, transactions sent, native balance, and whether the ECDSA public key is already visible. One key controls the account everywhere, so exposure on one chain counts on all.',c:'<span class="c"># any address, public RPCs, no keys</span>\n<span class="k">node</span> src/cli.ts scan 0xYourAddress --set mainnet\n\n  Grade F, At risk (15/100)\n  Ethereum   eoa  txs 42  12.5 ETH  key visible: YES\n  Polygon    eoa  txs  0  3000 POL  key visible: no'},
+ {t:'Generate',d:'Post-quantum key',x:'Create an ML-DSA-65 key (FIPS 204) on your own machine. The file holds a 32-byte seed with permissions 600 and never leaves your device.',c:'<span class="k">node</span> src/cli.ts keygen --out key.json\n\n  Generated ML-DSA-65 key → key.json (permissions 600)\n  Public key hash: 0x4ac6…3062'},
+ {t:'Bind',d:'Sign a proof',x:'The post-quantum key signs an EIP-712 digest of your address, chain, registry and nonce. Replays across chains, registries or key rotations fail verification.',c:'<span class="k">node</span> src/cli.ts bind --key key.json \\\n  --owner 0xYou --network sepolia\n\n  Binding proof (ML-DSA-65, nonce 0) → binding.json\n  Verifies: true'},
+ {t:'Register',d:'Publish on-chain',x:'Send registerKey from your own wallet. The key and proof go into the event log, so anyone can re-verify them without trusting Qubix. The scanner then shows the key as verified.',c:'<span class="k">cast</span> send $QUBIX_REGISTRY \\\n  "registerKey(uint8,bytes,bytes)" 2 \\\n  $(jq -r .publicKey binding.json) \\\n  $(jq -r .proof binding.json) --account you\n\n<span class="k">node</span> src/cli.ts verify --binding binding.json --network sepolia\n  VALID ML-DSA-65 binding · current key MATCHES'}];
+let si=0;const drawStep=()=>{$('steps').innerHTML=ST.map((s,i)=>`<button role="tab" id="st${i}" aria-selected="${i===si}"><span class="px" style="color:var(--orange)">${i+1}</span> ${s.t}<small>${s.d}</small></button>`).join('');$('stxt').innerHTML=`<h3>${ST[si].t}: ${ST[si].d.toLowerCase()}</h3><p>${ST[si].x}</p>`;$('scode').innerHTML=ST[si].c};
+$('steps').addEventListener('click',e=>{const b=e.target.closest('button');if(b){si=+b.id.slice(2);drawStep()}});
+$('steps').addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){si=(si+(e.key==='ArrowRight'?1:3))%4;drawStep();$('st'+si).focus()}});drawStep();
+
+// ---------- grades ----------
+const GC={A:'#0f8a5f',B:'#2e9e6b',C:'#c58a00',D:'#d9661f',F:'#c62f3b',R:'#5a6ad1'};
+const AC=[
+ {n:'At risk',g:'F',t:'At risk · 15/100',s:'Funds under an ECDSA key that is visible on-chain, no post-quantum key.',f:['Key visible from 42 transactions on Ethereum','12.5 ETH and 3,000 POL controlled only by ECDSA','Next: generate a post-quantum key and register it now']},
+ {n:'Registered',g:'D',t:'Registered, still exposed · 40/100',s:'A verified ML-DSA-65 key is on record; funds still sit under the visible ECDSA key.',f:['Binding proof verifies off-chain from the event log','4 ETH on Base still controlled by ECDSA','Next: move funds to a post-quantum smart account, then mark migrated']},
+ {n:'Migrated',g:'A',t:'Migrated · 95/100',s:'Verified ML-DSA-44 key, migration declared, no native funds left under ECDSA.',f:['Migrated to a smart contract account','Next: keep the old key offline and unused','Check tokens separately; only native balances are counted']},
+ {n:'Smart account',g:'R',t:'Review signers',s:'A contract account has no ECDSA key of its own; its safety depends on its signers.',f:['Contract on all 8 scanned networks','50 ETH held on Ethereum','Next: check whether its owners are post-quantum']},
+ {n:'Hidden key',g:'C',t:'Hidden key, unregistered · 60/100',s:'Funded but never sent a transaction, so the key is not yet visible.',f:['2 ETH on Arbitrum','Any transaction or public signature would reveal the key','Next: register from the account you will migrate to']},
+ {n:'Forged proof',g:'F',t:'At risk · invalid proof',s:'The registry accepted a fake proof (no on-chain check); Qubix verifies it and flags it.',f:['Binding proof does not verify: do not rely on it','1 ETH under a visible ECDSA key','Next: register a new key with a valid proof']},
+ {n:'EIP-7702',g:'F',t:'At risk · delegated EOA',s:'Delegating with EIP-7702 adds code, but the original ECDSA key keeps full control.',f:['7 tBNB controlled by the ECDSA key','Key visible from 3 transactions','Next: move to an account that verifies post-quantum signatures']}];
+let ai=0;const drawAcct=()=>{$('accts').innerHTML=AC.map((a,i)=>`<button aria-pressed="${i===ai}" data-i="${i}">${a.n}</button>`).join('');const a=AC[ai];$('gl').textContent=a.g;$('gl').style.background=GC[a.g];$('gt').textContent=a.t;$('gs').textContent=a.s;$('gf').innerHTML=a.f.map(x=>`<li>${esc(x)}</li>`).join('')};
+$('accts').addEventListener('click',e=>{const b=e.target.closest('button');if(b){ai=+b.dataset.i;drawAcct()}});drawAcct();
+
+// ---------- dev tabs ----------
+const TB=[{t:'Offline demo',c:'unzip qubix-ledger.zip && cd qubix-ledger\nnode src/cli.ts devnet\n# open http://127.0.0.1:8787, pick "devnet", click a demo account'},{t:'Scan mainnet',c:'node src/cli.ts scan 0xYourAddress --set mainnet\nnode src/cli.ts serve --set mainnet   # API + dashboard'},{t:'Tests',c:'npm test            # 32 tests, incl. OpenSSL interop\ncd contracts && forge test -vv   # Solidity suite + fuzzing'},{t:'API',c:'GET  /api/readiness/:address?set=mainnet\nPOST /api/bindings/verify      # check a proof\nPOST /api/bindings/calldata    # build registerKey data'}];
+let ti=0;const drawTab=()=>{$('tabs').innerHTML=TB.map((t,i)=>`<button role="tab" aria-selected="${i===ti}" data-i="${i}">${t.t}</button>`).join('');$('tcode').textContent=TB[ti].c};
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){ti=+b.dataset.i;drawTab()}});drawTab();
+$('copy').addEventListener('click',async e=>{try{await navigator.clipboard.writeText(TB[ti].c);e.target.textContent='Copied'}catch{e.target.textContent='Select and copy'}setTimeout(()=>e.target.textContent='Copy',1500)});
+const LY=[{b:'Users',s:'Wallets, exchanges, custodians, dApps',c:'#3a4f8f'},{b:'Off-chain services',s:'Security API, scanner, Rust attestor nodes, supply monitor',c:'#1d4fe6'},{b:'On-chain core (Solidity)',s:'QUBIX ERC-20, key registry, attestation stake, vesting; 8 chains via Chainlink CCIP',c:'#b8763a'},{b:'Verifiers',s:'ML-DSA and SLH-DSA in Rust (Arbitrum Stylus); Solidity fallback at ~1.2M gas',c:'#ff6a13'}];
+$('layers').innerHTML=LY.map(l=>`<div class="layer" style="background:${l.c}"><b>${l.b}</b><span>${l.s}</span></div>`).join('');
+
+// ---------- allocation ----------
+const AL=[{n:'Community and ecosystem',p:27,c:'#ff6a13',r:'5% at launch; the rest only against usage milestones, over up to 48 months.'},{n:'Attestor rewards',p:15,c:'#ff9a52',r:'Paid over 96 months to bonded attestors who verify binding proofs.'},{n:'Treasury',p:15,c:'#1d4fe6',r:'10% at launch, then 48 months; each draw approved by governance.'},{n:'Core team',p:15,c:'#b8763a',r:'12-month cliff, then 36 months streamed daily.'},{n:'Early backers',p:12,c:'#7a4a1f',r:'12-month cliff, then 24 months streamed daily.'},{n:'Public distribution',p:7,c:'#5f8cff',r:'Unlocked at launch.'},{n:'Liquidity',p:6,c:'#9fb6ff',r:'Paired in pools at launch.'},{n:'Security and bounty',p:3,c:'#e0a060',r:'25% at launch, then 36 months; funds audits and the bug bounty.'}];
+let al=-1;const fmt=n=>n.toLocaleString('en-GB');
+const drawAlloc=()=>{$('alloc').innerHTML=AL.map((a,i)=>`<button style="width:${a.p}%;background:${a.c}" aria-pressed="${i===al}" aria-label="${a.n}, ${a.p}%" data-i="${i}"></button>`).join('');$('legend').innerHTML=AL.map(a=>`<div><i style="background:${a.c}"></i><span>${a.n} <b>${a.p}%</b></span></div>`).join('');if(al>=0){const a=AL[al];$('ainfo').innerHTML=`<b>${a.n}: ${fmt(587e6*a.p/100)} QUBIX (${a.p}%).</b> ${a.r}`}};
+$('alloc').addEventListener('click',e=>{const b=e.target.closest('button');if(b){al=+b.dataset.i;drawAlloc()}});drawAlloc();
+const RD=[{b:'Design and legal',d:'Q1 2027',p:'Name and trademark, counsel, foundation',c:'#7a4a1f'},{b:'Testnets',d:'Q1–Q2 2027',p:'Token and CCIP on 8 chains, two audits',c:'#b8763a'},{b:'Mainnet launch',d:'Q3 2027, earliest',p:'Only after name, legal and audit gates',c:'#ff6a13'},{b:'Scale',d:'Q4 2027 on',p:'Rust verifiers live, revenue buybacks, DAO treasury',c:'#1d4fe6'}];
+$('road').innerHTML=RD.map(r=>`<div style="--c:${r.c}"><b>${r.b}</b><small>${r.d}</small><p>${r.p}</p></div>`).join('');
+
+// ---------- palette ----------
+const SW=[{n:'Bronze',h:'#B8763A'},{n:'Orange',h:'#FF6A13'},{n:'Blue',h:'#1D4FE6'},{n:'Deep blue',h:'#0D1F66'},{n:'Ink',h:'#0B1433'}];
+$('sw').innerHTML=SW.map(s=>`<button data-h="${s.h}"><i style="background:${s.h}"></i><span>${s.n}<small>${s.h}</small></span></button>`).join('');
+$('sw').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const sm=b.querySelector('small');try{await navigator.clipboard.writeText(b.dataset.h);sm.textContent='Copied'}catch{sm.textContent=b.dataset.h}setTimeout(()=>sm.textContent=b.dataset.h,1200)});
+
+// ---------- donation ----------
+const ADDR=$('btc').textContent.trim();
+const bech32ok=a=>{const CH='qpzry9x8gf2tvdw0s3jn54khce6mua7l',G=[0x3b6a57b2,0x26508e6d,0x1ea119fa,0x3d4233dd,0x2a1462b3];const i=a.lastIndexOf('1');if(i<1)return false;const hrp=a.slice(0,i),d=[...a.slice(i+1)].map(c=>CH.indexOf(c));if(d.some(x=>x<0))return false;let c=1;for(const v of[...[...hrp].map(x=>x.charCodeAt(0)>>5),0,...[...hrp].map(x=>x.charCodeAt(0)&31),...d]){const b=c>>>25;c=((c&0x1ffffff)<<5)^v;for(let k=0;k<5;k++)if((b>>>k)&1)c^=G[k]}return c===1&&hrp==='bc'&&d[0]===0};
+$('chk').textContent=bech32ok(ADDR)?'✓ Address checksum verified (bech32, mainnet)':'Address failed its checksum: do not send';
+const m=qrEncode('bitcoin:'+ADDR),n=m.length,q=4;let r='';m.forEach((row,y)=>row.forEach((d,x)=>{if(d)r+=`<rect x="${x+q}" y="${y+q}" width="1.02" height="1.02" fill="#0b1433"/>`}));
+$('qrsvg').setAttribute('viewBox',`0 0 ${n+2*q} ${n+2*q}`);$('qrsvg').setAttribute('shape-rendering','crispEdges');$('qrsvg').innerHTML=`<rect width="${n+2*q}" height="${n+2*q}" fill="#fff"/>`+r;
+$('btccopy').addEventListener('click',async e=>{try{await navigator.clipboard.writeText(ADDR);e.target.textContent='Copied'}catch{const s=getSelection(),rg=document.createRange();rg.selectNodeContents($('btc'));s.removeAllRanges();s.addRange(rg);e.target.textContent='Selected: copy it'}setTimeout(()=>e.target.textContent='Copy address',1800)});
+}
+</script>
+</body>
+</html>

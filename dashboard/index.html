@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qubix Ledger Dashboard</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <div class="brand">
+        <span class="mark" aria-hidden="true"><span></span></span>
+        <div>
+          <div class="wordmark">QUBIX LEDGER</div>
+          <div class="tag">Quantum-aware · Multi-chain · Secure</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#scan">Scan</a><a href="#verify">Verify proof</a><a href="#algorithms">Algorithms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="scan" class="card">
+      <h1>Quantum readiness check</h1>
+      <p class="muted">Checks one address across 8 EVM networks: whether its ECDSA public key is already visible on-chain, how much native balance that key controls, and whether a post-quantum key is registered with a valid proof.</p>
+      <form id="scan-form" class="row">
+        <input id="address" name="address" placeholder="0x… address" autocomplete="off" spellcheck="false" required>
+        <select id="set" name="set" aria-label="Network set"></select>
+        <button type="submit" id="scan-btn">Scan</button>
+      </form>
+      <div id="demo" class="chips" hidden></div>
+      <div id="scan-status" class="status" role="status"></div>
+    </section>
+
+    <section id="result" hidden>
+      <div class="card result-head">
+        <div id="grade" class="grade">?</div>
+        <div class="result-text">
+          <div id="label" class="label"></div>
+          <div id="summary"></div>
+          <div class="meta" id="meta"></div>
+        </div>
+      </div>
+      <div class="grid2">
+        <div class="card"><h2>Findings</h2><ul id="findings" class="findings"></ul></div>
+        <div class="card"><h2>Recommended actions</h2><ol id="actions" class="actions"></ol></div>
+      </div>
+      <div class="card">
+        <h2>By network</h2>
+        <div class="table-wrap"><table id="nets">
+          <thead><tr><th>Network</th><th>Account</th><th>Txs sent</th><th>Native balance</th><th>Key visible</th><th>PQ registry</th><th>Proof</th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+      </div>
+    </section>
+
+    <section id="verify" class="card">
+      <h2>Verify a binding proof</h2>
+      <p class="muted">Paste the JSON produced by <code>qubix bind</code>. Verification is ML-DSA (FIPS 204) over the EIP-712 binding digest; nothing secret is needed or sent.</p>
+      <textarea id="binding" rows="6" spellcheck="false" placeholder='{"owner":"0x…","chainId":"11155111","registry":"0x…","algorithm":2,"nonce":"0","publicKey":"0x…","proof":"0x…"}'></textarea>
+      <div class="row"><button id="verify-btn" type="button">Verify</button><span id="verify-out" class="status"></span></div>
+    </section>
+
+    <section id="algorithms" class="card">
+      <h2>Supported algorithms</h2>
+      <div class="table-wrap"><table id="algs"><thead><tr><th>ID</th><th>Name</th><th>Standard</th><th>Public key</th><th>Signature</th><th>Proofs verified here</th></tr></thead><tbody></tbody></table></div>
+    </section>
+
+    <footer class="muted small">
+      Qubix Ledger MVP v0.2 · Testnet software, not audited. Scores describe on-chain exposure only and are not financial or security advice.
+      The registry records migration evidence; it does not make funds quantum-safe by itself.
+    </footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

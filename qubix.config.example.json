@@ -1,0 +1,8 @@
+{
+  "registry": "0x0000000000000000000000000000000000000000",
+  "trustedVerifiers": [],
+  "networks": {
+    "sepolia": { "rpc": "https://ethereum-sepolia-rpc.publicnode.com", "fromBlock": "0x0" },
+    "base-sepolia": { "fromBlock": "0x0" }
+  }
+}

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Qubix Ledger</title>
-<meta name="claude:search" content="Brand site for Qubix Ledger, a multi-chain post-quantum security project for EVM networks. Visitors explore an animated pixel-voxel logo, a quantum threat chart, demo readiness grades, developer quickstarts, a proposed token plan, a brand kit and a Bitcoin donation card with QR code. Styled in bronze, orange and blue with pixel-art accents, like a crypto project landing page.">
+<meta name="claude:search" content="Brand site for Qubix Ledger, a multi-chain post-quantum security project for EVM networks. Visitors explore an animated pixel-voxel logo, a quantum threat chart, demo readiness grades, developer quickstarts, a proposed token plan and a Bitcoin donation card with QR code. Styled in bronze, orange and blue with pixel-art accents, like a crypto project landing page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -39,7 +39,7 @@ nav .in{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-
 </style>
 <nav><div class="in">
   <a class="brand px" href="#top"><svg id="navmark" viewBox="0 0 7 8" aria-hidden="true"></svg>Qubix Ledger</a>
-  <div class="links"><a href="#threat">Threat</a><a href="#product">Product</a><a href="#developers">Developers</a><a href="#backers">Backers</a><a href="#brand">Brand</a></div>
+  <div class="links"><a href="#threat">Threat</a><a href="#product">Product</a><a href="#developers">Developers</a><a href="#backers">Backers</a></div>
   <a class="btn pri" href="#support">Support</a>
 </div></nav>
 
@@ -201,29 +201,6 @@ nav .in{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-
 </div></section>
 
 <style>
-#brand .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:24px}
-.logo{border-radius:16px;display:grid;place-items:center;gap:14px;padding:36px 20px;text-align:center}
-.logo svg{width:96px;height:110px;image-rendering:pixelated}
-.logo .wm{font:700 28px Silkscreen,monospace}
-.type{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
-.type div{background:var(--panel);border-radius:12px;padding:16px}
-@media(max-width:860px){#brand .grid,.type{grid-template-columns:1fr}}
-</style>
-<section id="brand" class="band"><div class="in">
-  <h2>Brand kit: a cube of pixels in bronze, orange and blue</h2>
-  <p>The mark is a Q built from 7 × 8 pixels, lit from bronze through orange to blue: established value carried into a post-quantum future. Use it on white or deep blue, with clear space of two pixels around it.</p>
-  <div class="grid">
-    <div class="logo" style="background:#fff;color:#0b1433"><svg class="mk" viewBox="0 0 7 8" role="img" aria-label="Qubix Ledger mark"></svg><div class="wm">Qubix Ledger</div><button class="btn ghost" id="svgcopy" style="color:#0b1433">Copy SVG mark</button></div>
-    <div class="logo" style="background:#0d1f66;color:#fff"><svg class="mk" viewBox="0 0 7 8" role="img" aria-label="Qubix Ledger mark on blue"></svg><div class="wm">Qubix Ledger</div><span style="color:#c9d6ff">Quantum-aware. Multi-chain. Secure.</span></div>
-  </div>
-  <div class="type">
-    <div><div style="font:700 26px 'Space Grotesk'">Space Grotesk</div><span class="note">Headlines, 700</span></div>
-    <div><div style="font:500 22px Inter">Inter</div><span class="note">Body and interface, 400–600</span></div>
-    <div><div class="px" style="font-size:22px">Silkscreen</div><span class="note">Wordmark and pixel accents only</span></div>
-  </div>
-</div></section>
-
-<style>
 #support{background:linear-gradient(135deg,var(--bronze2),var(--bronze) 55%,#d98a3f);color:#fff}
 #support .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center}
 #support p{color:#fff3e6}
@@ -272,7 +249,6 @@ const ramp=(t,stops)=>{const n=stops.length-1,i=Math.min(n-1,Math.floor(t*n));re
 const BRAND=['#b8763a','#ff6a13','#1d4fe6'];
 const markSVG=()=>{let s='';Q.forEach((r,y)=>[...r].forEach((c,x)=>{if(c==='X')s+=`<rect x="${x}" y="${y}" width="1.02" height="1.02" fill="${ramp((x+y)/13,BRAND)}"/>`}));return s};
 document.querySelectorAll('svg.mk,#navmark').forEach(e=>e.innerHTML=markSVG());
-$('svgcopy').addEventListener('click',async e=>{const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 7 8" shape-rendering="crispEdges">${markSVG()}</svg>`;try{await navigator.clipboard.writeText(svg);e.target.textContent='Copied'}catch{e.target.textContent='Copy blocked'}setTimeout(()=>e.target.textContent='Copy SVG mark',1600)});
 
 // ---------- voxel hero ----------
 const cv=$('vox'),ctx=cv.getContext('2d');

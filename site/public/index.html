@@ -205,12 +205,9 @@ nav .in{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-
 .logo{border-radius:16px;display:grid;place-items:center;gap:14px;padding:36px 20px;text-align:center}
 .logo svg{width:96px;height:110px;image-rendering:pixelated}
 .logo .wm{font:700 28px Silkscreen,monospace}
-.sw{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:20px}
-.sw button{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg);color:var(--ink);text-align:left;cursor:pointer;padding:0;font:500 14px Inter}
-.sw i{display:block;height:84px}.sw span{display:block;padding:10px 12px}.sw small{display:block;color:var(--soft);font-family:"JetBrains Mono"}
 .type{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
 .type div{background:var(--panel);border-radius:12px;padding:16px}
-@media(max-width:860px){#brand .grid,.type{grid-template-columns:1fr}.sw{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){#brand .grid,.type{grid-template-columns:1fr}}
 </style>
 <section id="brand" class="band"><div class="in">
   <h2>Brand kit: a cube of pixels in bronze, orange and blue</h2>
@@ -219,7 +216,6 @@ nav .in{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-
     <div class="logo" style="background:#fff;color:#0b1433"><svg class="mk" viewBox="0 0 7 8" role="img" aria-label="Qubix Ledger mark"></svg><div class="wm">Qubix Ledger</div><button class="btn ghost" id="svgcopy" style="color:#0b1433">Copy SVG mark</button></div>
     <div class="logo" style="background:#0d1f66;color:#fff"><svg class="mk" viewBox="0 0 7 8" role="img" aria-label="Qubix Ledger mark on blue"></svg><div class="wm">Qubix Ledger</div><span style="color:#c9d6ff">Quantum-aware. Multi-chain. Secure.</span></div>
   </div>
-  <div class="sw" id="sw"></div>
   <div class="type">
     <div><div style="font:700 26px 'Space Grotesk'">Space Grotesk</div><span class="note">Headlines, 700</span></div>
     <div><div style="font:500 22px Inter">Inter</div><span class="note">Body and interface, 400–600</span></div>
@@ -254,11 +250,12 @@ nav .in{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-
 <style>
 footer{background:#050a1d;color:#a9b6dc;font-size:14px}
 footer .in{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+footer .made{border-top:1px solid #ffffff1a;margin-top:18px;padding-top:14px;justify-content:flex-start;color:#c9d6ff}
 </style>
 <footer class="band" style="padding-block:28px"><div class="in">
   <a class="brand px" href="#top" style="color:#fff"><svg class="mk" viewBox="0 0 7 8" style="width:26px;height:30px" aria-hidden="true"></svg>Qubix Ledger</a>
   <span>Testnet MVP, not audited by a third party. Readiness grades describe on-chain exposure only. MIT licence.</span>
-</div></footer>
+</div><div class="in made"><span>Made via JazzFB, EST 2026</span></div></footer>
 
 <script>
 {
@@ -351,11 +348,6 @@ const drawAlloc=()=>{$('alloc').innerHTML=AL.map((a,i)=>`<button style="width:${
 $('alloc').addEventListener('click',e=>{const b=e.target.closest('button');if(b){al=+b.dataset.i;drawAlloc()}});drawAlloc();
 const RD=[{b:'Design and legal',d:'Q1 2027',p:'Name and trademark, counsel, foundation',c:'#7a4a1f'},{b:'Testnets',d:'Q1–Q2 2027',p:'Token and CCIP on 8 chains, two audits',c:'#b8763a'},{b:'Mainnet launch',d:'Q3 2027, earliest',p:'Only after name, legal and audit gates',c:'#ff6a13'},{b:'Scale',d:'Q4 2027 on',p:'Rust verifiers live, revenue buybacks, DAO treasury',c:'#1d4fe6'}];
 $('road').innerHTML=RD.map(r=>`<div style="--c:${r.c}"><b>${r.b}</b><small>${r.d}</small><p>${r.p}</p></div>`).join('');
-
-// ---------- palette ----------
-const SW=[{n:'Bronze',h:'#B8763A'},{n:'Orange',h:'#FF6A13'},{n:'Blue',h:'#1D4FE6'},{n:'Deep blue',h:'#0D1F66'},{n:'Ink',h:'#0B1433'}];
-$('sw').innerHTML=SW.map(s=>`<button data-h="${s.h}"><i style="background:${s.h}"></i><span>${s.n}<small>${s.h}</small></span></button>`).join('');
-$('sw').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const sm=b.querySelector('small');try{await navigator.clipboard.writeText(b.dataset.h);sm.textContent='Copied'}catch{sm.textContent=b.dataset.h}setTimeout(()=>sm.textContent=b.dataset.h,1200)});
 
 // ---------- donation ----------
 const ADDR=$('btc').textContent.trim();
